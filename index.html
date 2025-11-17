@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Plataforma ONG - Início</title>
+  <link rel="stylesheet" href="css/style.css"> 
+</head>
+<body>
+  
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <!-- Ajuste da Logo -->
+      <a href="index.html" class="logo-link" aria-label="Plataforma ONG - Voltar para o Início">
+        <img src="assets/logo.png" alt="Logotipo da Plataforma ONG" class="logo" />
+      </a>
+      
+      <nav role="navigation" aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Início</a></li>
+          <li><a href="projects.html">Projetos</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <button class="btn-primary" id="loginBtn">Entrar</button>
+    </div>
+  </header>
+
+  <main class="container main">
+    <h1 class="page-title">Bem-vindo à Plataforma ONG</h1>
+    <p class="page-description">Conectando doadores e voluntários às causas que importam.</p>
+
+    <!-- Seção de Destaque -->
+    <section class="hero card" style="text-align: center; padding: 3rem;">
+        <h2>Faça a Diferença Hoje</h2>
+        <p style="margin-bottom: 1.5rem; color: var(--text-light);">Navegue por nossos projetos e descubra como você pode contribuir.</p>
+        <a href="projects.html" class="btn-primary" style="padding: 1rem 2rem; font-size: 1.1rem;">Ver Todos os Projetos</a>
+    </section>
+
+    <!-- Seção de Estatísticas (Simuladas) -->
+    <section class="donations-section">
+        <h2>Nossas Conquistas Recentes</h2>
+        <div class="grid stats-grid">
+            <div class="card stat-card">
+                <h3>Projetos Ativos</h3>
+                <p class="stat-number">12</p>
+            </div>
+            <div class="card stat-card">
+                <h3>Voluntários Cadastrados</h3>
+                <p class="stat-number">458</p>
+            </div>
+            <div class="card stat-card">
+                <h3>Doações (Mês)</h3>
+                <p class="stat-number">R$ 15.420</p>
+            </div>
+            <div class="card stat-card">
+                <h3>Horas de Voluntariado</h3>
+                <p class="stat-number">3.100 h</p>
+            </div>
+        </div>
+    </section>
+
+  </main>
+  
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Plataforma ONG — Projeto pedagógico</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

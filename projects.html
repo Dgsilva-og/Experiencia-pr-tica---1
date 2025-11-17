@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Plataforma ONG - Projetos</title>
+  <!-- Assumindo que você tem um link para o seu arquivo de estilo CSS -->
+  <link rel="stylesheet" href="css/style.css"> 
+</head>
+<body>
+  
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <img src="assets/logo.png" alt="Logotipo da Plataforma ONG" class="logo" />
+      <nav role="navigation" aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projects.html" aria-current="page">Projetos</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <button class="btn-primary" id="loginBtn">Entrar</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Projetos Ativos e Concluídos</h1>
+    <p class="page-description">Conheça as iniciativas que transformam vidas. Você pode doar, ser voluntário ou apenas divulgar!</p>
+
+    <section class="filters" aria-label="Filtros de projetos">
+        <label for="search">Buscar Projeto:</label>
+        <input type="search" id="search" placeholder="Ex: Educação, Plantio..." />
+        
+        <label for="status">Status:</label>
+        <select id="status">
+            <option value="ativos">Ativos</option>
+            <option value="concluidos">Concluídos</option>
+            <option value="todos">Todos</option>
+        </select>
+    </section>
+
+    <section class="projects" aria-labelledby="projects-list-title">
+        <h2 id="projects-list-title" class="sr-only">Lista de Projetos</h2>
+        
+        <!-- Lista de Projetos Estáticos - Apenas para visualização inicial -->
+        <div id="fullProjectsList" class="grid projects-grid">
+
+            <!-- Projeto 1: Alimentando Sorrisos (Ativo) -->
+            <article class="card project-full-card shadow-md hover:shadow-lg transition">
+                <img src="assets/img/projeto1.jpg" alt="Foto de um projeto de distribuição de alimentos" style="width:100%; height:160px; object-fit:cover; border-radius:8px 8px 0 0;">
+                <div style="padding: 1rem;">
+                    <h3>Alimentando Sorrisos <span class="badge badge-primary">ATIVOS</span></h3>
+                    <p class="project-goal">Meta: R$ 5.000,00 | Arrecadado: R$ 3.500,00</p>
+                    <p>Distribuição mensal de cestas básicas para famílias carentes na zona sul.</p>
+                </div>
+            </article>
+
+            <!-- Projeto 2: Mãos na Massa (Concluído) -->
+            <article class="card project-full-card shadow-md hover:shadow-lg transition">
+                <img src="assets/img/projeto4.jpg" alt="Foto de um curso profissionalizante de panificação" style="width:100%; height:160px; object-fit:cover; border-radius:8px 8px 0 0;">
+                <div style="padding: 1rem;">
+                    <h3>Mãos na Massa <span class="badge badge-success">CONCLUÍDOS</span></h3>
+                    <p class="project-goal">Meta: R$ 8.500,00 | Arrecadado: R$ 8.500,00</p>
+                    <p>Curso profissionalizante de panificação e confeitaria, com foco em inclusão social.</p>
+                </div>
+            </article>
+
+            <!-- Projeto 3: Saúde na Comunidade (Ativo) -->
+            <article class="card project-full-card shadow-md hover:shadow-lg transition">
+                <img src="assets/img/projeto6.jpg" alt="Foto de atendimentos básicos de saúde" style="width:100%; height:160px; object-fit:cover; border-radius:8px 8px 0 0;">
+                <div style="padding: 1rem;">
+                    <h3>Saúde na Comunidade <span class="badge badge-primary">ATIVOS</span></h3>
+                    <p class="project-goal">Meta: R$ 7.000,00 | Arrecadado: R$ 2.100,00</p>
+                    <p>Atendimentos básicos de saúde e palestras sobre bem-estar em bairros afastados.</p>
+                </div>
+            </article>
+            
+        </div>
+    </section>
+
+  </main>
+  
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Plataforma ONG — Projeto pedagógico</p>
+    </div>
+  </footer>
+
+  <!-- Manter o JS para o rodapé e filtros funcionarem (embora os projetos estáticos não sejam afetados pelo filtro) -->
+  <script src="js/app.js"></script> 
+</body>
+</html>

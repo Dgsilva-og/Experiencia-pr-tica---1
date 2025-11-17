@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Plataforma ONG - Dashboard</title>
+  <link rel="stylesheet" href="css/style.css"> 
+</head>
+<body>
+  
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <img src="assets/logo.png" alt="Logotipo da Plataforma ONG" class="logo" />
+      <nav role="navigation" aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projects.html">Projetos</a></li>
+          <li><a href="dashboard.html" aria-current="page">Dashboard</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <button class="btn-primary" id="loginBtn">Sair</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Dashboard Administrativo (Simulado)</h1>
+    <p class="page-description">Visão geral das principais métricas da ONG.</p>
+
+    <section class="stats-grid grid" aria-label="Estatísticas principais">
+        <article class="card stat-card" tabindex="0">
+            <h3>Projetos Ativos</h3>
+            <p class="stat-number" id="totalProjects">12</p>
+        </article>
+        <article class="card stat-card" tabindex="0">
+            <h3>Voluntários Cadastrados</h3>
+            <p class="stat-number" id="totalVolunteers">458</p>
+        </article>
+        <article class="card stat-card" tabindex="0">
+            <h3>Doações (Mês)</h3>
+            <p class="stat-number currency" id="totalDonations">R$ 15.420</p>
+        </article>
+        <article class="card stat-card" tabindex="0">
+            <h3>Horas de Voluntariado</h3>
+            <p class="stat-number" id="totalHours">3.100 h</p>
+        </article>
+    </section>
+
+    <section class="dashboard-section" aria-labelledby="donations-title">
+        <h2 id="donations-title">Doações por Projeto (Simulado)</h2>
+        <div class="card chart-area">
+            <p>Aqui seria um gráfico (ex: usando Chart.js) mostrando a evolução das doações ou a distribuição por projeto.</p>
+            <div style="height: 200px; background-color: #f0f0f5; border-radius: 8px; margin-top: 1rem; display: flex; align-items: center; justify-content: center; color: #777;">
+                [Área para Gráfico]
+            </div>
+        </div>
+    </section>
+
+  </main>
+  
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Plataforma ONG — Projeto pedagógico</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
